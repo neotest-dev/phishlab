@@ -34,7 +34,7 @@ npm run preview
 | `/victim` | Víctima: bandeja, correo con señales de alerta y portal falso | Expositor 2 |
 | `/soc` | Analista SOC: compara dominios, confirma phishing y escala | Expositor 3 |
 | `/response` | Respuesta: contiene, recupera la cuenta y genera el informe | Expositor 4 |
-| `/cierre` | Cierre: 5 claves para no caer en phishing y cronología completa | Todos |
+| `/cierre` | Resultados: matriz de evidencias y aprendizajes, 5 claves y cronología completa | Todos |
 | `/guion` | Guion completo para ensayar (se puede imprimir o guardar como PDF) | Todos |
 
 ## Cómo exponer (guía para los 4 expositores)
